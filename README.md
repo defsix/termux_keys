@@ -162,10 +162,10 @@ config — defaults, `Match` blocks, etc. — not just what's on that one `Host`
 line):
 
 ```
- 1) [work] web1 (admin@192.168.1.50)
- 2) [work] web2 (admin@192.168.1.51)
- 3) [personal] phone (def@100.90.203.111)
- 4) loose (root@10.0.0.9)
+ 1) [work] web1 (admin@192.0.2.10)
+ 2) [work] web2 (admin@192.0.2.11)
+ 3) [personal] phone (user@192.0.2.50)
+ 4) loose (root@192.0.2.9)
 ```
 
 <p align="center">
